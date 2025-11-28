@@ -136,8 +136,7 @@ We may update this privacy policy from time to time. We will notify you of any c
 
 If you have questions about this privacy policy, please contact us:
 
-- **Email:** [Your Email]
-- **GitHub:** [Repository URL]
+- **GitHub:** https://github.com/wabi-media/2H2O
 
 ## Transparency
 
